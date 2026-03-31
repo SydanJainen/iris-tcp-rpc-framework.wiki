@@ -29,12 +29,11 @@ Result: "olleh"
 
 | Page | Content |
 |------|---------|
-| [Architecture Overview](01-Architecture-Overview) | System structure, layers, hexagonal, SOLID principles |
-| [DI Container](02-DI-Container) | Custom DI Containers for C++20 and Python, Concepts, testability |
-| [Protocol](03-Protocol) | Length-prefixed JSON framing, message format, error codes, system commands |
-| [Metrics and Transaction Log](04-Metrics-and-Transaction-Log) | Performance metrics, transaction history, UUID tracking |
-| [Use Cases](05-Use-Cases) | All use cases with main and alternative flows |
-| [Diagrams](06-Diagrams) | UML class diagrams, sequence diagrams, flowcharts, use case diagrams |
+| [Architecture Overview](Architecture-Overview) | System structure, layers, hexagonal, SOLID principles |
+| [DI Container](DI-Container) | Custom DI Containers for C++20 and Python, Concepts, testability |
+| [Protocol](Protocol) | Length-prefixed JSON framing, message format, error codes, system commands |
+| [Metrics and Transaction Log](Metrics-and-Transaction-Log) | Performance metrics, transaction history, UUID tracking |
+| [Diagrams](Diagrams) | UML class diagrams, sequence diagrams |
 
 ---
 
